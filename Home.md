@@ -1,6 +1,6 @@
 
 # CreateLoadingPage:
-   Dependencies:
+ Dependencies:
  dom element id to build in, loading graphics url;
 
  create dom element for graphics;
@@ -15,7 +15,7 @@ myLoadingGraphics.src=url
 }
 # GetCategoryData:
 
- Dependencies:API Url;
+  Dependencies:API Url;
   Send request to API url;
 
   When receive data, then convert data to readable format;
