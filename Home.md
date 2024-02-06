@@ -1,17 +1,33 @@
 
 # CreateLoadingPage:
-   Description:
-### dom element id to build in, loading graphics url;
-### create dom element for graphics;
-### create dom element for text;
+   Dependencies:
+ dom element id to build in, loading graphics url;
+
+ create dom element for graphics;
+
+ create dom element for text;
+
+function CreateLoadingScreen(i,url){
+
+let myloadingGraphics=document.createElement(img)
+
+myLoadingGraphics.src=url
+}
 # GetCategoryData:
-  Description:API Url;
+
+ Dependencies:API Url;
   Send request to API url;
+
   When receive data, then convert data to readable format;
+
   send data to receiveCategoryData.
+
 # ReceiveCategoryData:
-  Description:data
+  Dependencies:data
+
   if data as expected, send data to BuildNavBar;
+
   else
+
   send to errorSystem.
             
