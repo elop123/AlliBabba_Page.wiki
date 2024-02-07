@@ -1,13 +1,13 @@
 
 # CreateLoadingPage:
  Dependencies:
- dom element id to build in, loading graphics url;
+ dom element id to build in, loading graphics url; css class to add to build id.
 
  create dom element for graphics;
 
  create dom element for text;
 
-function CreateLoadingScreen(i,url){
+function CreateLoadingScreen(id,url){
 
 let myloadingGraphics=document.createElement(img)
 
